@@ -1,0 +1,36 @@
+﻿title,creator,year,country,language,description,cultural_tags,cognitive_tags,mood_tags,style_tags,discovery_level,cognitive_value_score,normalized_popularity
+The Homecoming,V S Naipaul,2001,UK,English,Epic family saga spanning two centuries of Indian diaspora in Trinidad,diaspora,philosophical,contemplative,literary_realism,pulitzer,curated,0.95,0.78
+A House for Mr Biswas,V S Naipaul,1961,UK,English,Masterpiece of Caribbean literature about a man chasing independence,diaspora,literary,melancholic,literary_realism,booker,curated,0.95,0.82
+Midnight's Children,Salman Rushdie,1981,UK,English,Magical realist masterpiece of India's independence through one man's life,diaspora,magical_realism,epic,literary_magic_realism,booker,curated,0.96,0.88
+Shame,Salman Rushdie,1983,UK,English,Political satire of Pakistan through magical realism,diaspora,magical_realism,provocative,literary_magic_realism,booker,curated,0.94,0.80
+The God of Small Things,Arundhati Roy,1997,India,English,A tragic family saga exploring caste and forbidden love in Kerala,diaspora,literary,melancholic,literary_realism,booker,curated,0.95,0.88
+The White Tiger,Aravind Adiga,2008,India,English,Darkly comic story of a low-caste man rising in new India,diaspora,literary,provocative,literary_realism,booker,curated,0.93,0.85
+The Dispossessed,Ursula K Le Guin,1974,USA,English,Anarchist utopia across two worlds -- political philosophy in narrative form,philosophical,consciousness_expanding,intellectual,sci_fi,nebula,curated,0.96,0.82
+The Left Hand of Darkness,Ursula K Le Guin,1969,USA,English,Gender-bending sci-fi exploring how society shapes identity,philosophical,consciousness_expanding,meditative,sci_fi,nebula,curated,0.96,0.85
+Demian,Hermann Hesse,1919,Germany,German,Young man's spiritual awakening and search for self,spiritual,consciousness_expanding,meditative,spiritual_fiction,curated,0.95,0.85
+Siddhartha,Hermann Hesse,1922,Germany,German,Timeless journey of self-discovery along ancient India's rivers,spiritual,consciousness_expanding,meditative,spiritual_fiction,curated,0.96,0.90
+Steppenwolf,Hermann Hesse,1927,Germany,German,Inner conflict of a divided soul between civilization and wilderness,philosophical,consciousness_expanding,melancholic,psychological_fiction,curated,0.94,0.85
+Kafka on the Shore,Haruki Murakami,2002,Japan,Japanese,Magical realist dual narrative of fate cats and classical music,philosophical,magical_realism,surreal,literary_magic_realism,curated,0.96,0.92
+Norwegian Wood,Haruki Murakami,1987,Japan,Japanese,Nostalgic coming-of-age story of love and loss in 1960s Tokyo,romantic,emotional,nostalgic,literary_realism,curated,0.92,0.90
+Wind-Up Bird Chronicle,Haruki Murakami,1994,Japan,Japanese,Surrealist journey through Japan's hidden depths and WWII history,philosophical,magical_realism,surreal,literary_magic_realism,curated,0.95,0.88
+1Q84,Haruki Murakami,2010,Japan,Japanese,Dual narrative in an alternate 1984 Japan with cults and doubles,philosophical,magical_realism,surreal,literary_magic_realism,curated,0.94,0.88
+The Stranger,Albert Camus,1942,France,French,Existentialist classic of absurdity and indifference,philosophical,consciousness_expanding,contemplative,philosophical_fiction,nobel,curated,0.96,0.92
+The Plague,Albert Camus,1947,France,French,Allegory of human resilience during a plague in Oran,philosophical,consciousness_expanding,meditative,philosophical_fiction,nobel,curated,0.95,0.88
+The Brothers Karamazov,Fyodor Dostoevsky,1880,Russia,Russian,Epic philosophical novel of brothers confronting faith and morality,dostoevsky,philosophical,meditative,philosophical_fiction,curated,0.97,0.90
+Crime and Punishment,Fyodor Dostoevsky,1866,Russia,Russian,Psychological thriller of guilt and redemption in St Petersburg,dostoevsky,psychological,tense,psychological_fiction,curated,0.96,0.90
+Notes from Underground,Fyodor Dostoevsky,1864,Russia,Russian,Proto-existentialist novel of a bitter underground man,dostoevsky,philosophical,rebellious,philosophical_fiction,curated,0.95,0.82
+The Idiot,Fyodor Dostoevsky,1869,Russia,Russian,A Christ-like prince navigating Russian high society,dostoevsky,philosophical,contemplative,philosophical_fiction,curated,0.95,0.85
+Pale Fire,Vladimir Nabokov,1962,USA,English,Unique novel-poem puzzle of unreliable narration,philosophical,consciousness_expanding,surreal,literary_puzzle,curated,0.95,0.82
+One Hundred Years of Solitude,Gabriel Garcia Marquez,1967,Colombia,Spanish,Magical realist epic of a family and a town across seven generations,magical_realism,epic,melancholic,literary_magic_realism,curated,0.97,0.92
+Love in the Time of Cholera,Gabriel Garcia Marquez,1985,Colombia,Spanish,Patient love spanning fifty years on a Caribbean coast,romantic,literary,nostalgic,literary_realism,nobel,curated,0.94,0.88
+The Master and Margarita,Mikhail Bulgakov,1967,Russia,Russian,Surrealist satire of Soviet society through Satan's visit to Moscow,philosophical,magical_realism,surreal,literary_magic_realism,curated,0.96,0.88
+Invisible Man,Ralph Ellison,1952,USA,English,Invisible black man navigating America's racial subconscious,diaspora,philosophical,tense,literary_realism,curated,0.96,0.85
+Beloved,Toni Morrison,1987,USA,English,Haunting ghost story of a mother who killed her child to save her from slavery,historical,emotional,melancholic,literary_realism,nobel,curated,0.96,0.85
+Song of Solomon,Toni Morrison,1977,USA,English,Black American saga from Michigan to Africa across four generations,diaspora,emotional,epic,literary_realism,curated,0.95,0.82
+The Alchemist,Paulo Coelho,1988,brazil,Portuguese,Allegory of a shepherd's journey to find treasure in Egypt,spiritual,consciousness_expanding,meditative,allegorical_fiction,curated,0.90,0.92
+The Prophet,Kahlil Gibran,1923,Lebanon,English,Poetic essays on life love and spirituality,spiritual,consciousness_expanding,meditative,poetry,curated,0.95,0.90
+The Glass Castle,Jeannette Walls,2005,USA,English,Powerful memoir of growing up in poverty with unconventional parents,memoir,emotional,poignant,memoir,curated,0.92,0.85
+Man's Search for Meaning,Viktor Frankl,1946,Austria,German,Psychiatrist's survival in Auschwitz and his logotherapy philosophy,philosophical,consciousness_expanding,meditative,philosophical_nonfiction,curated,0.97,0.92
+The Glass Bead Game,Hermann Hesse,1943,Germany,German,Intellectual utopia of a scholar in a future caste system,philosophical,consciousness_expanding,intellectual,sci_fi,curated,0.95,0.80
+The Moonstone,Wilkie Collins,1868,UK,English,First great English detective novel about a stolen Indian diamond,literary,philosophical,tense,mystery,curated,0.92,0.78
+A Passage to India,E M Forster,1924,UK,English,British-colonial tensions in India through friendship and accusation,diaspora,literary,reflective,literary_realism,curated,0.94,0.82

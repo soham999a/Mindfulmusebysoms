@@ -6,6 +6,8 @@ import { useToast } from "@/hooks/use-toast";
 
 const ITEMS_PER_PAGE = 10;
 
+const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || 'http://localhost:8000';
+
 export function useRecommendations() {
   const [recommendations, setRecommendations] = useState<Recommendation[]>([]);
   const [allRecommendations, setAllRecommendations] = useState<Recommendation[]>([]);
@@ -39,13 +41,28 @@ export function useRecommendations() {
     setIsSearchMode(false);
 
     try {
-      const { data, error: fnError } = await supabase.functions.invoke('generate-recommendations', {
-        body: { userProfile, category, count: 15 }
+      const response = await fetch(`${BACKEND_URL}/api/recommend`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          origin_country: userProfile.country || 'India',
+          preferred_languages: ['English'],
+          style_preferences: category === 'movies' ? userProfile.movieStyle : category === 'music' ? userProfile.musicType : userProfile.bookGenre,
+          personality_traits: userProfile.personalityTraits || [],
+          current_mood: userProfile.mood || [],
+          current_activity: userProfile.activity?.[0] || '',
+          diaspora_tags: userProfile.alignments || [],
+          content_type: category,
+          count: 20,
+        }),
       });
 
-      if (fnError) {
-        throw new Error(fnError.message || 'Failed to generate recommendations');
+      if (!response.ok) {
+        const errorText = await response.text();
+        throw new Error(errorText || `HTTP ${response.status}`);
       }
+
+      const data = await response.json();
 
       if (data.error) {
         throw new Error(data.error);
@@ -56,13 +73,16 @@ export function useRecommendations() {
           id: rec.id || crypto.randomUUID(),
           title: rec.title,
           creator: rec.creator,
-          origin: rec.origin || rec.year || '',
-          reason: rec.aiReason || rec.reason || '',
-          tags: rec.tags || [],
-          score: rec.score || 80,
-          platforms: rec.platforms || [],
-          isRegional: rec.isRegional || false,
-          thumbnail: rec.thumbnail || undefined, // Map thumbnail from API response
+          origin: rec.year || rec.country || '',
+          reason: rec.explanation || '',
+          tags: rec.cultural_tags || rec.match_reasons || [],
+          score: Math.round((rec.final_score || 0.5) * 100),
+          platforms: rec.platform_links ? Object.entries(rec.platform_links).map(([name, url]) => ({
+            name: name.replace('_', ' '),
+            url: url as string,
+          })) : [],
+          isRegional: rec.is_regional || rec.isRegional || false,
+          thumbnail: rec.cover_image_url || undefined,
         }));
         setAllRecommendations(mappedRecommendations);
         paginateResults(mappedRecommendations, 1);
@@ -95,13 +115,29 @@ export function useRecommendations() {
     setIsSearchMode(true);
 
     try {
-      const { data, error: fnError } = await supabase.functions.invoke('generate-recommendations', {
-        body: { userProfile, category, searchQuery, count: 15 }
+      const response = await fetch(`${BACKEND_URL}/api/recommend`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          origin_country: userProfile.country || 'India',
+          preferred_languages: ['English'],
+          style_preferences: category === 'movies' ? userProfile.movieStyle : category === 'music' ? userProfile.musicType : userProfile.bookGenre,
+          personality_traits: userProfile.personalityTraits || [],
+          current_mood: userProfile.mood || [],
+          current_activity: userProfile.activity?.[0] || '',
+          diaspora_tags: userProfile.alignments || [],
+          content_type: category,
+          search_query: searchQuery,
+          count: 20,
+        }),
       });
 
-      if (fnError) {
-        throw new Error(fnError.message || 'Failed to search content');
+      if (!response.ok) {
+        const errorText = await response.text();
+        throw new Error(errorText || `HTTP ${response.status}`);
       }
+
+      const data = await response.json();
 
       if (data.error) {
         throw new Error(data.error);
@@ -112,13 +148,16 @@ export function useRecommendations() {
           id: rec.id || crypto.randomUUID(),
           title: rec.title,
           creator: rec.creator,
-          origin: rec.origin || rec.year || '',
-          reason: rec.aiReason || rec.reason || '',
-          tags: rec.tags || [],
-          score: rec.score || 80,
-          platforms: rec.platforms || [],
-          isRegional: rec.isRegional || false,
-          thumbnail: rec.thumbnail || undefined,
+          origin: rec.year || rec.country || '',
+          reason: rec.explanation || '',
+          tags: rec.cultural_tags || rec.match_reasons || [],
+          score: Math.round((rec.final_score || 0.5) * 100),
+          platforms: rec.platform_links ? Object.entries(rec.platform_links).map(([name, url]) => ({
+            name: name.replace('_', ' '),
+            url: url as string,
+          })) : [],
+          isRegional: rec.is_regional || rec.isRegional || false,
+          thumbnail: rec.cover_image_url || undefined,
         }));
         setAllRecommendations(mappedRecommendations);
         paginateResults(mappedRecommendations, 1);

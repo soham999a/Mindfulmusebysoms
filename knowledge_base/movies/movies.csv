@@ -1,0 +1,52 @@
+﻿title,creator,year,country,language,description,cultural_tags,cognitive_tags,mood_tags,style_tags,festival_tags,discovery_level,cognitive_value_score,normalized_popularity
+Pather Panchali,Satyajit Ray,1956,India,Bengali,A masterpiece of Indian parallel cinema about rural Bengal life and childhood innocence,philosophical,emotional,contemplative,world_folk,cannes,niche,0.95,0.78
+Aparajito,Satyajit Ray,1956,India,Bengali,The second film in the Apu Trilogy exploring family and tradition in Bengal,philosophical,emotional,reflective,cinematic,cannes,curated,0.92,0.72
+The World of Apu,Satyajit Ray,1959,India,Bengali,The final Apu Trilogy film -- a profound meditation on life and loss,philosophical,emotional,melancholic,cinematic,cannes berlin,curated,0.94,0.75
+Jalsaghar,Satyajit Ray,1958,India,Bengali,Poetic film about a dying feudal landlord and his love for music,artistic,cultural,contemplative,cinematic,cannes,curated,0.91,0.7
+The Distant Echo,Abbas Kiarostami,1997,Iran,Persian,A philosophical road movie through the Iranian landscape exploring guilt and memory,philosophical,consciousness_expanding,meditative,art_cinema,cannes berlin,rare,0.93,0.55
+Taste of Cherry,Abbas Kiarostami,1997,Iran,Persian,Provocative meditation on life and death through a driver's passengers,philosophical,consciousness_expanding,contemplative,art_cinema,cannes berlin,rare,0.94,0.6
+Close-Up,Mohsen Makhmalbaf,1990,Iran,Persian,Innovative docudrama blurring reality and fiction in Iranian cinema,artistic,consciousness_expanding,provocative,art_cinema,venice,rare,0.95,0.5
+The White Balloon,Jafar Panahi,1991,Iran,Persian,Enchanting tale of a young girl's quest for a goldfish in Tehran,cultural,emotional,gentle,art_cinema,cannes,rare,0.88,0.52
+Bicycle Thieves,Vittorio De Sica,1948,Italy,Italian,Neorealist classic about a father and son searching for a stolen bicycle,labor_rights,emotional,tragic,neorealism,cannes berlin,curated,0.93,0.82
+8 1/2,Federico Fellini,1963,Italy,Italian,Surrealist masterpiece of a director's creative crisis and memories,dreamlike,consciousness_expanding,surreal,art_cinema,cannes oscar,curated,0.95,0.78
+La Dolce Vita,Federico Fellini,1960,Italy,Italian,Iconic portrayal of decadent Roman nightlife and spiritual emptiness,artistic,emotional,nostalgic,cinematic,cannes,curated,0.92,0.8
+Yi Yi,Edward Yang,2000,Taiwan,Mandarin,Intimate family drama spanning three generations in Taipei,cultural,philosophical,contemplative,art_cinema,cannes berlin,curated,0.94,0.65
+In the Mood for Love,Wong Kar-wai,2000,Hong Kong,Cantonese,Visually stunning tale of unrequited love in 1960s Hong Kong,romantic,emotional,melancholic,cinematic,cannes BAFTA,curated,0.93,0.85
+Chungking Express,Wong Kar-wai,1994,Hong Kong,Cantonese,Stylish romantic drama with intersecting love stories in Hong Kong,romantic,emotional,nostalgic,cinematic,BAFTA,curated,0.91,0.8
+Wings of Desire,Wim Wenders,1987,Germany,German,Fantastic angel film observing humans in cold war Berlin,philosophical,consciousness_expanding,meditative,art_cinema,cannes,curated,0.92,0.7
+Paris Texas,Wim Wenders,1984,Germany,German,Haunting road movie through the American Southwest,cultural,emotional,melancholic,cinematic,cannes,curated,0.93,0.72
+The Return of the Dragon,John Woo,1973,Hong Kong,Mandarin,Legendary martial arts drama about honor and revenge,martial_arts,emotional,intense,action,rare,0.82,0.68,
+Ugetsu,Yasujiro Ozu,1953,Japan,Japanese,Haunting tale of ambition and tragedy in 16th century Japan,philosophical,emotional,melancholic,classical_cinema,venice,curated,0.93,0.65
+Tokyo Story,Yasujiro Ozu,1953,Japan,Japanese,Ozu's masterpiece about elderly parents visiting ungrateful children,cultural,philosophical,contemplative,classical_cinema,BAFTA,curated,0.95,0.75
+Late Spring,Yasujiro Ozu,1949,Japan,Japanese,Delicate father-daughter story about tradition and change,cultural,emotional,gentle,classical_cinema,cannes,curated,0.92,0.7
+Harakiri,Masaki Kobayashi,1962,Japan,Japanese,Powerful samurai film about honor and sacrifice,philosophical,emotional,intense,classical_cinema,cannes,curated,0.94,0.72
+The Ballad of Narayama,Shohei Imamura,1983,Japan,Japanese,Brutal and poetic tale of rural Japanese survival,cultural,philosophical,tragic,art_cinema,cannes berlin,rare,0.93,0.6
+Memento,Christopher Nolan,2000,USA,English,Groundbreaking thriller told in reverse memory,psychological,consciousness_expanding,tense,thriller,oscar,mainstream,0.91,0.92
+Amores Perros,Gonzalo Inarritu,2000,Mexico,Spanish,A brutal triptych of interconnected lives in Mexico City,artistic,emotional,intense,art_cinema,cannes,curated,0.93,0.75
+Y Tu Mama Tampoco,Alfonso Cuaron,2001,Mexico,Spanish,Coming-of-age road trip through Mexico exploring desire and friendship,young_adult,emotional,nostalgic,cinematic,BAFTA,curated,0.91,0.78
+City of God,Fernando Meirelles,2002,Brazil,Portuguese,Raw portrayal of favela life in Rio de Janeiro through two childhood friends,social,emotional,intense,art_cinema,oscar BAFTA,curated,0.94,0.88
+Central Station,Walter Salles,1998,brazil,Portuguese,Poignant journey of an ex-teacher and orphaned boy across Brazil,literary,emotional,gentle,cinematic,cannes,curated,0.92,0.7
+The Official Story,Luis Puenzo,1985,Argentina,Spanish,Drama of a wealthy woman confronting Argentina's dictatorship past,political,emotional,tense,political,oscar,curated,0.93,0.65
+The Secret in Their Eyes,Juan Jose Campanella,2009,Argentina,Spanish,Crime thriller about obsession justice and unresolved desire,criminal,philosophical,tense,thriller,oscar,curated,0.92,0.8
+The Emigrants,Jan Troell,1971,Sweden,Swedish,Epic saga of Swedish emigrants seeking a new life in America,historical,literary,melancholic,historical_drama,cannes,curated,0.92,0.65
+Fanny and Alexander,Ingmar Bergman,1982,Sweden,Swedish,Opulent family drama with magical and dark undertones,cultural,emotional,fantastical,cinematic,oscar cannes,curated,0.95,0.75
+Wild Strawberries,Ingmar Bergman,1957,Sweden,Swedish,An aging professor reflects on his life through a series of dreams,philosophical,consciousness_expanding,contemplative,art_cinema,berlin,curated,0.95,0.72
+Persona,Ingmar Bergman,1966,Sweden,Swedish,Mysterious blend of identities and consciousness,cult,consciousness_expanding,surreal,art_cinema,cannes,curated,0.94,0.78
+The Seventh Seal,Ingmar Bergman,1957,Sweden,Swedish,Allegorical medieval drama about death playing chess,philosophical,consciousness_expanding,meditative,art_cinema,cannes,curated,0.95,0.8
+La Haine,Mathieu Kassovitz,1995,France,French,A potent portrait of three friends in a Paris suburb facing discrimination,social,political,tense,art_cinema,cannes BAFTA,curated,0.94,0.82
+Amelie,Jean-Pierre Jeunet,2001,France,French,Charming magical realist tale of a shy waitress in Montmartre,romantic,emotional,whimsical,romantic_comedy,cannes oscar,mainstream,0.89,0.9
+The 400 Blows,Francois Truffaut,1959,France,French,Seminal French New Wave story of a misunderstood boy,artistic,emotional,troubled,french_new_wave,cannes,curated,0.94,0.78
+Breathless,Jean-Luc Godard,1960,France,French,Iconic French New Wave crime drama of a petty thief in Paris,artistic,emotional,rebellious,french_new_wave,cannes,curated,0.91,0.82
+The Umbrellas of Cherbourg,Jacques Demy,1964,France,French,Entirely sung musical love story in vibrant colors,romantic,emotional,whimsical,musical,cannes,curated,0.9,0.78
+La Belle et la Bete,Jean Cocteau,1946,France,French,Fantastical retelling of the classic fairy tale with surreal visuals,artistic,fantasy,magical,art_cinema,venice,curated,0.92,0.75
+The Color of Pomegranates,Sergei Parajanov,1969,Armenia,Armenian,Highly stylized poetic portrait of Armenian poet Sayat Nova,cultural,consciousness_expanding,meditative,art_cinema,cannes berlin,rare,0.95,0.5
+Andrei Rublev,Andrei Tarkovsky,1966,Russia,Russian,Epic portrait of the 15th century Russian icon painter,dostoevsky,consciousness_expanding,meditative,art_cinema,cannes,rare,0.95,0.65
+Stalker,Andrei Tarkovsky,1979,Russia,Russian,Haunting sci-fi journey into a mysterious Zone searching for wishes,philosophical,consciousness_expanding,meditative,sci_fi,cannes berlin,curated,0.96,0.75
+Nostalgia,Tarkovsky,1983,Italy,Russian,A Russian poet finding beauty and melancholy in Italy,poetic,consciousness_expanding,melancholic,art_cinema,cannes,curated,0.93,0.65
+Solaris,Andrei Tarkovsky,1972,Russia,Russian,Slow-burn sci-fi exploring memory and consciousness through a sentient planet,philosophical,consciousness_expanding,meditative,sci_fi,cannes,curated,0.95,0.75
+The Return,Andrey Zvyagintsev,2003,Russia,Russian,Dark allegory of two brothers searching for their father,cultural,philosophical,dark,art_cinema,cannes,rare,0.93,0.6
+The Declaration of the Dead,Carlos Saura,1976,Spain,Spanish,A deeply moving story about Spanish Civil War veterans confronting their past,historical,emotional,melancholic,art_cinema,cannes,curated,0.91,0.62
+Lourdes,Jessica Hausner,2019,Austria,German,A meditative exploration of faith and the desire for miracles,philosophical,consciousness_expanding,meditative,art_cinema,venice,curated,0.9,0.55
+Moolaade,Sembene Ousmane,2004,Senegal,French,A powerful tale of women protecting young girls from circumcision in Senegal,political,cultural,poignant,world_cinema,cannes,rare,0.93,0.5
+Dekalog,Krzysztof Kieslowski,1988,Poland,Polish,Ten philosophical tales based on the Ten Commandments,dostoevsky,philosophical,contemplative,art_cinema,curated,0.96,0.7,
+A Brighter Summer Day,Edward Yang,1991,Taiwan,Mandarin,Epic coming-of-age story set against Taipei's political turmoil,cultural,emotional,intense,art_cinema,cannes berlin,rare,0.95,0.58

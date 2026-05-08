@@ -1,0 +1,41 @@
+name: Build Knowledge Base
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'knowledge_base/**'
+      - 'backend/db/**'
+      - '.github/workflows/build_kb.yml'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          pip install -r backend/requirements.txt
+
+      - name: Build knowledge base
+        run: python backend/db/build_kb.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      - name: Upload knowledge base artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: knowledge-base
+          path: |
+            backend/db/items_metadata.json
+            backend/db/faiss_index.bin
+          retention-days: 7

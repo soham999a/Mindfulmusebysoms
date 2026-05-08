@@ -1,0 +1,43 @@
+name: Deploy Backend
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          pip install -r backend/requirements.txt
+
+      - name: Build knowledge base
+        run: python backend/db/build_kb.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      - name: Download knowledge base artifacts
+        uses: dawidd6/action-download-artifact@v3
+        with:
+          name: knowledge-base
+          path: backend/db/
+
+      - name: Deploy to Railway
+        uses: railway-actions/deploy@v1
+        with:
+          token: ${{ secrets.RAILWAY_TOKEN }}
+          service: mindful-muse-backend
+          environment: production
+          cwd: backend
